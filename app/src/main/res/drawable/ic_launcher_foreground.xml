@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Minimalist wand shaft -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M34,74 L68,40 L73,45 L39,79 Z" />
+    <!-- Wand tip accent -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M64,44 L68,40 L73,45 L69,49 Z" />
+    <!-- Sparkles -->
+    <path
+        android:fillColor="#38BDF8"
+        android:pathData="M74,26 L76,31 L81,33 L76,35 L74,40 L72,35 L67,33 L72,31 Z" />
+    <path
+        android:fillColor="#A5B4FC"
+        android:pathData="M56,24 L57.5,27.5 L61,29 L57.5,30.5 L56,34 L54.5,30.5 L51,29 L54.5,27.5 Z" />
+    <path
+        android:fillColor="#A5B4FC"
+        android:pathData="M80,48 L81.5,51.5 L85,53 L81.5,54.5 L80,58 L78.5,54.5 L75,53 L78.5,51.5 Z" />
+</vector>

@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">LingoWand</string>
+    <string name="app_tagline">Private Offline AI Translator</string>
+    <string name="accessibility_service_description">Reads visible on-screen text locally only when you tap the LingoWand Floating Magic Wand to translate it offline. Password fields are always ignored and no text leaves your device.</string>
+</resources>

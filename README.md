@@ -14,6 +14,9 @@ LingoWand is an offline-first Android translator built with **Kotlin**, **Jetpac
 - **Offline Voice & Dictionary**: On-device `SpeechRecognizer` (where supported), sentence-resumable Play/Pause offline TTS, and Room-backed dictionary/phrasebook for English, Hindi, Bengali, and Odia.
 - **Offline Model Manager**: Resumable downloads, pause/resume/cancel, SHA-256 integrity checks, and local storage management.
 
+## Documentation
+- [Project & App Context Summary](docs/PROJECT_CONTEXT.md)
+
 ## Build & Test (Termux + Ubuntu Proot)
 ```bash
 ./build.sh test --offline      # Run JVM unit tests (36 tests)
